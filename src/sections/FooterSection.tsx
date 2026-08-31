@@ -5,7 +5,7 @@ import { FadeIn } from '../components/FadeIn';
 const SOCIAL_LINKS = [
   { label: 'Instagram', href: '#' },
   { label: 'Behance', href: '#' },
-  { label: 'LinkedIn', href: '#' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/faham-sheikh-077a342a8/' },
   { label: 'Twitter / X', href: '#' },
 ];
 
@@ -54,11 +54,11 @@ export const FooterSection: React.FC = () => {
                 Email
               </span>
               <a
-                href="mailto:jack@3dcreator.com"
+                href="mailto:fahamsheikh27@gmail.com"
                 className="text-[#D7E2EA] font-medium uppercase tracking-wide hover:opacity-70 transition-opacity duration-200"
                 style={{ fontSize: 'clamp(1rem, 2vw, 1.5rem)' }}
               >
-                jack@3dcreator.com
+                fahamsheikh27@gmail.com
               </a>
             </div>
           </FadeIn>
@@ -94,7 +94,7 @@ export const FooterSection: React.FC = () => {
             className="text-[#D7E2EA]/30 font-light uppercase tracking-widest"
             style={{ fontSize: 'clamp(0.65rem, 1vw, 0.85rem)' }}
           >
-            © {new Date().getFullYear()} Jack — 3D Creator. All rights reserved.
+            © {new Date().getFullYear()} Faham — 3D Creator. All rights reserved.
           </p>
           <p
             className="text-[#D7E2EA]/30 font-light uppercase tracking-widest"

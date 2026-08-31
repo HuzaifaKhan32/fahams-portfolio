@@ -1,60 +1,55 @@
 import React from 'react';
 import { FadeIn } from '../components/FadeIn';
 
-interface ServiceItem {
+interface SkillItem {
   num: string;
   name: string;
   desc: string;
 }
 
-const SERVICES_DATA: ServiceItem[] = [
+const SKILLS_DATA: SkillItem[] = [
   {
     num: "01",
-    name: "3D Modeling",
-    desc: "Creation of detailed objects, characters, or environments tailored to specific client needs, ideal for games, products, and visualizations."
+    name: "Modeling",
+    desc: "Creation of detailed 3D objects, characters, hard-surface models, and immersive environments tailored for games, products, and cinematic visualizations."
   },
   {
     num: "02",
-    name: "Rendering",
-    desc: "High-quality, photorealistic renders that showcase designs with custom lighting, textures, and materials to bring concepts to life."
+    name: "Texturing",
+    desc: "High-fidelity PBR texture authoring, photorealistic and stylized materials, UV unwrapping, and surface details that bring 3D assets to life."
   },
   {
     num: "03",
-    name: "Motion Design",
-    desc: "Dynamic animations and motion graphics that add energy and storytelling to brands, products, and digital experiences."
+    name: "Animation",
+    desc: "Dynamic keyframe animation, character rigging, motion design, and physics simulation that deliver fluid movement and compelling visual storytelling."
   },
   {
     num: "04",
-    name: "Branding",
-    desc: "Crafting cohesive visual identities -- from logos to full brand systems -- that communicate a clear and memorable presence."
-  },
-  {
-    num: "05",
-    name: "Web Design",
-    desc: "Designing clean, modern, and conversion-focused websites with attention to layout, typography, and user experience."
+    name: "Lighting",
+    desc: "Cinematic lighting setups, volumetric atmosphere, realistic shadows, and photorealistic rendering that establish mood and visual depth."
   }
 ];
 
 export const ServicesSection: React.FC = () => {
   return (
     <section
-      id="services"
+      id="skills"
       className="bg-[#FFFFFF] text-[#0C0C0C] rounded-t-[40px] sm:rounded-t-[50px] md:rounded-t-[60px] px-5 sm:px-8 md:px-10 py-20 sm:py-24 md:py-32 relative z-20"
     >
       <div className="w-full max-w-5xl mx-auto flex flex-col">
-        {/* Services Heading */}
+        {/* Skills Heading */}
         <FadeIn delay={0} y={40} className="w-full text-center mb-16 sm:mb-20 md:mb-28">
           <h2
             className="font-black uppercase tracking-tight text-[#0C0C0C]"
             style={{ fontSize: 'clamp(3rem, 12vw, 160px)' }}
           >
-            Services
+            Skills
           </h2>
         </FadeIn>
 
-        {/* Services List */}
+        {/* Skills List */}
         <div className="w-full border-t border-[rgba(12,12,12,0.15)] flex flex-col">
-          {SERVICES_DATA.map((item, index) => (
+          {SKILLS_DATA.map((item, index) => (
             <FadeIn
               key={item.num}
               delay={index * 0.1}

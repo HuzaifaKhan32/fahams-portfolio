@@ -26,10 +26,10 @@ export const HeroSection: React.FC = () => {
         className="w-full flex justify-between items-center px-6 md:px-10 pt-6 md:pt-8 z-20 relative"
       >
         <div className="flex justify-between w-full border-b border-[#D7E2EA]/10 pb-4">
-          {['About', 'Price', 'Projects', 'Contact'].map((label) => (
+          {['About', 'Skills', 'Projects', 'Contact'].map((label) => (
             <a
               key={label}
-              onClick={() => scrollToSection(label === 'Price' ? 'services' : label.toLowerCase())}
+              onClick={() => scrollToSection(label.toLowerCase())}
               className="text-[#D7E2EA] font-medium uppercase tracking-wider text-sm md:text-lg lg:text-[1.4rem] cursor-pointer hover:opacity-70 transition-opacity duration-200"
             >
               {label}
@@ -74,7 +74,7 @@ export const HeroSection: React.FC = () => {
             >
               <img
                 src="https://shrug-person-78902957.figma.site/_components/v2/d24c01ad3a56fc65e942a1f501eb73db42d7cf9a/Rectangle_40443.81459862.png"
-                alt="Jack Portrait"
+                alt="Faham Portrait"
                 className="w-full h-auto object-contain select-none pointer-events-none"
                 style={{ filter: 'drop-shadow(0 10px 40px rgba(0,0,0,0.6))' }}
               />

@@ -87,7 +87,7 @@ export const AboutSection: React.FC = () => {
         {/* Animated paragraph text */}
         <div className="mb-16 sm:mb-20 md:mb-24 px-4">
           <AnimatedText
-            text="With more than five years of experience in design, i focus on branding, web design, and user experience, i truly enjoy working with businesses that aim to stand out and present their best image. Let's build something incredible together!"
+            text="With deep expertise in 3D art and visual craft, i specialize in modeling, texturing, animation, and lighting. I truly enjoy working on ambitious projects that aim to stand out with striking visual storytelling. Let's build something incredible together!"
             className="text-[#D7E2EA] font-medium max-w-[560px] mx-auto"
             style={{ fontSize: 'clamp(1rem, 2vw, 1.35rem)' } as React.CSSProperties}
           />
